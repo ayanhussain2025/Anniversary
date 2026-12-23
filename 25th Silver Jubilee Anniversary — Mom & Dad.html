@@ -1,0 +1,2478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 25th Silver Jubilee — Mom &amp; Amjad Hussain | From Ayan &amp; Rehan Hussain</title>
+  <meta name="description" content="Celebrating 25 years of love, faith, and family for Mom & Amjad Hussain (23 December 2001 – 23 December 2026), with love from their sons Ayan Hussain & Rehan Hussain." />
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       DESIGN TOKENS — LUXURY SILVER JUBILEE
+       Deep Midnight Navy, Brushed Sterling Silver, Champagne Gold
+       ===================================================================== */
+    :root {
+      --bg-deep: #070B16;
+      --bg-navy: #0E162B;
+      --bg-card: rgba(14, 22, 43, 0.72);
+      --bg-card-solid: #0F172D;
+      --silver: #E2E8F0;
+      --silver-muted: #CBD5E1;
+      --silver-dim: #94A3B8;
+      --gold: #D4AF37;
+      --gold-light: #F3DFA2;
+      --gold-dark: #9B7B20;
+      --border-silver: rgba(226, 232, 240, 0.16);
+      --border-gold: rgba(212, 175, 55, 0.36);
+      --shadow-luxury: 0 24px 64px -16px rgba(0, 0, 0, 0.65);
+      --shadow-gold: 0 0 36px rgba(212, 175, 55, 0.16);
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --radius-pill: 9999px;
+      --font-display: 'Cinzel', 'Playfair Display', Georgia, serif;
+      --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--silver);
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 15% 8%, rgba(212, 175, 55, 0.10), transparent 60%),
+        radial-gradient(ellipse 70% 45% at 85% 22%, rgba(226, 232, 240, 0.08), transparent 60%),
+        radial-gradient(ellipse 85% 55% at 50% 88%, rgba(212, 175, 55, 0.09), transparent 65%);
+      background-attachment: fixed;
+      line-height: 1.65;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body.gate-locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: #FFFFFF;
+      line-height: 1.2;
+      font-weight: 600;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      min-height: 44px;
+      touch-action: manipulation;
+    }
+
+    button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: 2px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Ambient Starfield Background for Main Page */
+    #ambientCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.7;
+    }
+
+    /* Global Confetti Canvas */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1200;
+    }
+
+    /* =====================================================================
+       PART 1: OPENING GAME GATE ("Catch 25 Silver Moments")
+       ===================================================================== */
+    .game-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.14), transparent 55%),
+        radial-gradient(circle at 20% 80%, rgba(203, 213, 225, 0.10), transparent 50%),
+        linear-gradient(170deg, #04070F 0%, #070B16 52%, #0E162B 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--silver);
+      overflow: hidden;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.85s ease;
+    }
+
+    .game-gate.unlocked {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    #gameCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      touch-action: manipulation;
+      cursor: pointer;
+    }
+
+    .gate-top {
+      position: relative;
+      z-index: 2;
+      pointer-events: none;
+      text-align: center;
+      padding: clamp(1rem, 3.2vw, 2rem) 1.25rem 0.5rem;
+      max-width: 760px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .gate-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.4rem 1.05rem;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 22, 43, 0.7);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(10px);
+      font-size: clamp(0.7rem, 1.8vw, 0.8rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+    }
+
+    .gate-title {
+      font-size: clamp(1.6rem, 4.8vw, 2.8rem);
+      background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 45%, #F3DFA2 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.35rem;
+      letter-spacing: 0.04em;
+    }
+
+    .gate-subtitle {
+      font-size: clamp(0.86rem, 2vw, 1rem);
+      color: var(--silver-muted);
+      max-width: 560px;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    .gate-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem 0.9rem;
+      margin-top: 0.7rem;
+      font-size: 0.76rem;
+      color: var(--silver);
+    }
+
+    .gate-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.24rem 0.65rem;
+      border-radius: var(--radius-pill);
+      background: rgba(7, 11, 22, 0.68);
+      border: 1px solid var(--border-silver);
+    }
+
+    /* Unlock Celebration Banner */
+    .gate-unlock-banner {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0.92);
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gate-unlock-banner.show {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .unlock-card {
+      background: rgba(14, 22, 43, 0.92);
+      border: 1.5px solid var(--gold-light);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 2.5rem);
+      text-align: center;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 0 64px rgba(212, 175, 55, 0.32), 0 28px 60px rgba(0, 0, 0, 0.6);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .unlock-eyebrow {
+      font-size: 0.76rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.45rem;
+    }
+
+    .unlock-card h2 {
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      color: #FFFFFF;
+      margin-bottom: 0.6rem;
+    }
+
+    .unlock-dedication {
+      display: inline-block;
+      padding: 0.42rem 1rem;
+      border-radius: var(--radius-pill);
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.88rem;
+      font-weight: 500;
+      margin-top: 0.35rem;
+    }
+
+    /* Gate Bottom Controls */
+    .gate-bottom {
+      position: relative;
+      z-index: 3;
+      padding: 0.85rem 1.25rem clamp(1rem, 3.2vw, 1.65rem);
+      max-width: 700px;
+      margin: 0 auto;
+      width: 100%;
+      pointer-events: none;
+    }
+
+    .gate-progress-card {
+      background: rgba(14, 22, 43, 0.78);
+      border: 1px solid var(--border-silver);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.15rem;
+      pointer-events: auto;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .gate-progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.45rem;
+      font-size: 0.85rem;
+    }
+
+    .gate-years-label {
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .gate-catch-label {
+      color: var(--silver-dim);
+      font-size: 0.8rem;
+    }
+
+    .gate-track {
+      height: 11px;
+      width: 100%;
+      border-radius: var(--radius-pill);
+      background: rgba(226, 232, 240, 0.12);
+      overflow: hidden;
+      border: 1px solid rgba(226, 232, 240, 0.2);
+    }
+
+    .gate-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, #94A3B8 0%, #E2E8F0 45%, #F3DFA2 78%, #D4AF37 100%);
+      box-shadow: 0 0 16px rgba(243, 223, 162, 0.65);
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gate-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+      pointer-events: auto;
+      flex-wrap: wrap;
+    }
+
+    .gate-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1.05rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.83rem;
+      font-weight: 500;
+      transition: all 0.22s ease;
+    }
+
+    .gate-btn-ghost {
+      background: rgba(226, 232, 240, 0.08);
+      border: 1px solid var(--border-silver);
+      color: var(--silver);
+    }
+    .gate-btn-ghost:hover {
+      background: rgba(226, 232, 240, 0.16);
+      border-color: var(--gold-light);
+    }
+
+    .gate-btn-skip {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.26), rgba(243, 223, 162, 0.22));
+      border: 1px solid var(--gold-light);
+      color: #FFFFFF;
+    }
+    .gate-btn-skip:hover {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.42), rgba(243, 223, 162, 0.36));
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       FLOATING TOP/BOTTOM CONTROL BAR (After Unlock)
+       ===================================================================== */
+    .floating-bar {
+      position: fixed;
+      bottom: 1.15rem;
+      left: 50%;
+      transform: translate(-50%, 24px);
+      z-index: 400;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.35rem;
+      border-radius: var(--radius-pill);
+      background: rgba(7, 11, 22, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .floating-bar.visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+      pointer-events: auto;
+    }
+
+    .bar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.9rem;
+      border-radius: var(--radius-pill);
+      color: var(--silver);
+      font-size: 0.78rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .bar-btn:hover {
+      background: rgba(212, 175, 55, 0.2);
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 520px) {
+      .bar-btn .bar-label { display: none; }
+      .bar-btn { padding: 0.55rem 0.85rem; font-size: 0.95rem; }
+    }
+
+    /* =====================================================================
+       MAIN SITE LAYOUT & TYPOGRAPHY
+       ===================================================================== */
+    .main-site {
+      position: relative;
+      z-index: 2;
+      padding-bottom: 5.5rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 clamp(1.1rem, 4vw, 2.25rem);
+    }
+
+    .section {
+      padding: clamp(3.5rem, 7vw, 5.75rem) 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto clamp(2rem, 4.5vw, 3rem);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+    }
+
+    .eyebrow::before, .eyebrow::after {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4.2vw, 2.7rem);
+      background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 65%, #F3DFA2 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.6rem;
+      letter-spacing: 0.03em;
+    }
+
+    .section-desc {
+      color: var(--silver-dim);
+      font-size: clamp(0.94rem, 2vw, 1.04rem);
+      font-weight: 300;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Buttons */
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #F3DFA2 0%, #D4AF37 60%, #B48F28 100%);
+      color: #070B16;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      box-shadow: 0 10px 28px -8px rgba(212, 175, 55, 0.5);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px -8px rgba(212, 175, 55, 0.7);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.7rem;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 22, 43, 0.65);
+      color: var(--silver);
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1px solid var(--border-gold);
+      text-decoration: none;
+      transition: all 0.22s ease;
+    }
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.16);
+      color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* =====================================================================
+       1. HERO SECTION (No Images — Pure Animated Crest & Typography)
+       ===================================================================== */
+    .hero {
+      min-height: 94vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(3rem, 7vw, 5.5rem) 1.25rem clamp(2.5rem, 5vw, 4rem);
+      position: relative;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-date-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.44rem 1.25rem;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 22, 43, 0.72);
+      border: 1px solid var(--border-gold);
+      font-size: clamp(0.72rem, 1.8vw, 0.84rem);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .jubilee-crest-wrap {
+      width: clamp(148px, 30vw, 192px);
+      margin: 0 auto 1.25rem;
+      animation: floatSlow 5.5s ease-in-out infinite;
+      filter: drop-shadow(0 0 28px rgba(212, 175, 55, 0.28));
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.35rem, 3.5vw, 1.95rem);
+      color: var(--gold-light);
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 6vw, 4.15rem);
+      letter-spacing: 0.04em;
+      background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 45%, #F3DFA2 80%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.98rem, 2.2vw, 1.18rem);
+      color: var(--silver-muted);
+      max-width: 620px;
+      margin: 0 auto 1.5rem;
+      font-weight: 300;
+    }
+
+    .hero-dedication-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.55rem 1.35rem;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.14), rgba(226, 232, 240, 0.08));
+      border: 1px solid var(--border-gold);
+      color: #FFFFFF;
+      font-size: clamp(0.84rem, 2vw, 0.96rem);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .hero-dedication-badge strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+
+    /* =====================================================================
+       2. LIVE TICKING ANNIVERSARY COUNTER
+       ===================================================================== */
+    .counter-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+      box-shadow: var(--shadow-luxury), var(--shadow-gold);
+      text-align: center;
+    }
+
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+
+    @media (max-width: 820px) {
+      .counter-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 440px) {
+      .counter-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .counter-box {
+      background: rgba(7, 11, 22, 0.65);
+      border: 1px solid var(--border-silver);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 0.6rem;
+    }
+
+    .counter-num {
+      font-family: var(--font-display);
+      font-size: clamp(1.7rem, 4vw, 2.55rem);
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1.08;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .counter-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--silver-dim);
+      margin-top: 0.35rem;
+    }
+
+    /* =====================================================================
+       3. STRICTLY 5 PHOTO SLOTS GALLERY ("Our 5 Cherished Memories")
+       ===================================================================== */
+    .gallery-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-btn {
+      padding: 0.52rem 1.15rem;
+      border-radius: var(--radius-pill);
+      background: rgba(14, 22, 43, 0.72);
+      border: 1px solid var(--border-silver);
+      color: var(--silver-muted);
+      font-size: 0.84rem;
+      font-weight: 500;
+      transition: all 0.22s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--gold-light);
+      color: #FFFFFF;
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, #F3DFA2, #D4AF37);
+      border-color: var(--gold-light);
+      color: #070B16;
+      font-weight: 700;
+    }
+
+    .gallery-note {
+      max-width: 760px;
+      margin: 0 auto 2rem;
+      padding: 0.75rem 1.15rem;
+      border-radius: var(--radius-sm);
+      background: rgba(14, 22, 43, 0.75);
+      border: 1px dashed rgba(212, 175, 55, 0.42);
+      font-size: 0.82rem;
+      color: var(--silver-muted);
+      text-align: center;
+    }
+
+    .gallery-note code {
+      color: var(--gold-light);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: rgba(7, 11, 22, 0.6);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+    }
+
+    /* Curated 5-Photo Bento Grid:
+       Row 1: Slot 1 (Mom & Dad 1) | Slot 2 (Mom & Dad 2)
+       Row 2: Slot 3 (All Family — Full Width Cinematic Showcase)
+       Row 3: Slot 4 (With Mummy)  | Slot 5 (With Papa) */
+    .five-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(1.15rem, 2.8vw, 1.85rem);
+    }
+
+    .photo-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-silver);
+      border-radius: var(--radius-md);
+      padding: 0.85rem;
+      box-shadow: var(--shadow-luxury);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.32s ease,
+                  box-shadow 0.32s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-gold);
+      box-shadow: var(--shadow-luxury), var(--shadow-gold);
+    }
+
+    .photo-card.featured-wide {
+      grid-column: 1 / -1;
+    }
+
+    .photo-card.hidden-slot {
+      display: none;
+    }
+
+    @media (max-width: 700px) {
+      .five-photo-grid {
+        grid-template-columns: 1fr;
+      }
+      .photo-card.featured-wide {
+        grid-column: auto;
+      }
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: #090F20;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      cursor: pointer;
+    }
+
+    .photo-card.featured-wide .photo-frame {
+      aspect-ratio: 16 / 9;
+    }
+
+    @media (max-width: 700px) {
+      .photo-card.featured-wide .photo-frame {
+        aspect-ratio: 4 / 3;
+      }
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-card:hover .photo-frame img {
+      transform: scale(1.04);
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 3;
+      padding: 0.26rem 0.75rem;
+      border-radius: var(--radius-pill);
+      background: rgba(7, 11, 22, 0.84);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      pointer-events: none;
+    }
+
+    /* Metallic Silver-and-Gold Graceful Pre-Upload Placeholder */
+    .photo-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      background:
+        radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.14), transparent 65%),
+        linear-gradient(145deg, #0E162B 0%, #090F20 100%);
+      border: 1px dashed rgba(226, 232, 240, 0.25);
+      border-radius: var(--radius-sm);
+    }
+
+    .photo-placeholder svg {
+      width: 46px;
+      height: 46px;
+      color: var(--gold-light);
+      opacity: 0.85;
+      margin-bottom: 0.75rem;
+    }
+
+    .placeholder-slot-title {
+      font-family: var(--font-display);
+      font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+      color: #FFFFFF;
+      margin-bottom: 0.25rem;
+    }
+
+    .placeholder-path {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+      color: var(--gold-light);
+      background: rgba(7, 11, 22, 0.75);
+      border: 1px solid var(--border-gold);
+      padding: 0.24rem 0.65rem;
+      border-radius: 6px;
+      margin-top: 0.45rem;
+    }
+
+    .photo-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.95rem 0.35rem 0.2rem;
+    }
+
+    .photo-meta h3 {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 0.18rem;
+    }
+
+    .photo-meta p {
+      font-size: 0.86rem;
+      color: var(--silver-dim);
+      line-height: 1.48;
+    }
+
+    .preview-local-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.42rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      min-height: 36px;
+    }
+
+    .preview-local-btn:hover {
+      background: var(--gold);
+      color: #070B16;
+    }
+
+    /* =====================================================================
+       4. HEARTFELT ANNIVERSARY LETTER (Keepsake Parchment/Glass)
+       ===================================================================== */
+    .letter-card {
+      max-width: 820px;
+      margin: 0 auto;
+      background: linear-gradient(160deg, rgba(16, 25, 48, 0.9) 0%, rgba(9, 14, 29, 0.94) 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: clamp(2rem, 5vw, 3.75rem) clamp(1.5rem, 5vw, 3.5rem);
+      box-shadow: var(--shadow-luxury), var(--shadow-gold);
+      position: relative;
+    }
+
+    .letter-card::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      border-radius: calc(var(--radius-lg) - 8px);
+      pointer-events: none;
+    }
+
+    .letter-seal {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      margin: 0 auto 1.25rem;
+      background: linear-gradient(135deg, #F3DFA2, #D4AF37);
+      color: #070B16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      box-shadow: 0 0 24px rgba(212, 175, 55, 0.45);
+    }
+
+    .letter-salutation {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.55rem, 3.8vw, 2.15rem);
+      color: var(--gold-light);
+      text-align: center;
+      margin-bottom: 1.35rem;
+    }
+
+    .letter-body p {
+      font-size: clamp(0.96rem, 2vw, 1.06rem);
+      color: var(--silver);
+      line-height: 1.85;
+      margin-bottom: 1.15rem;
+      font-weight: 300;
+    }
+
+    .letter-signoff {
+      margin-top: 2rem;
+      text-align: right;
+      border-top: 1px solid var(--border-silver);
+      padding-top: 1.25rem;
+    }
+
+    .letter-signoff .closing {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--silver-muted);
+    }
+
+    .letter-signoff .sons {
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2.6vw, 1.35rem);
+      color: var(--gold-light);
+      margin-top: 0.25rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* =====================================================================
+       5. 25-YEAR JOURNEY TIMELINE (Text-Only, No Extra Photos)
+       ===================================================================== */
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0.75rem 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      transform: translateX(-50%);
+      background: linear-gradient(180deg, transparent, var(--silver-dim) 10%, var(--gold) 50%, var(--silver-dim) 90%, transparent);
+    }
+
+    .timeline-item {
+      position: relative;
+      width: 50%;
+      padding: 0.5rem 2.25rem 1.75rem;
+    }
+
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+      left: 50%;
+      text-align: left;
+    }
+
+    .timeline-icon {
+      position: absolute;
+      top: 0.9rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #0E162B;
+      border: 2px solid var(--gold-light);
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      z-index: 2;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-icon { right: -17px; }
+    .timeline-item:nth-child(even) .timeline-icon { left: -17px; }
+
+    .timeline-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-silver);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.45rem;
+      backdrop-filter: blur(10px);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .timeline-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-3px);
+    }
+
+    .timeline-year {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--gold-light);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.2rem;
+      display: block;
+    }
+
+    .timeline-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      color: #FFFFFF;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-card p {
+      font-size: 0.9rem;
+      color: var(--silver-dim);
+      font-weight: 300;
+    }
+
+    @media (max-width: 740px) {
+      .timeline::before { left: 18px; }
+      .timeline-item {
+        width: 100%;
+        left: 0 !important;
+        text-align: left !important;
+        padding: 0.4rem 0 1.4rem 3.4rem;
+      }
+      .timeline-item .timeline-icon {
+        left: 1px !important;
+        right: auto !important;
+      }
+    }
+
+    /* =====================================================================
+       6. TRIBUTES FROM THEIR SONS & FAMILY WISHES WALL
+       ===================================================================== */
+    .tributes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (max-width: 700px) {
+      .tributes-grid { grid-template-columns: 1fr; }
+    }
+
+    .tribute-card {
+      background: linear-gradient(155deg, rgba(14, 22, 43, 0.88), rgba(7, 11, 22, 0.88));
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 3.5vw, 2.25rem);
+      box-shadow: var(--shadow-luxury);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tribute-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.12rem, 2.4vw, 1.32rem);
+      color: var(--silver);
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+    }
+
+    .tribute-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      border-top: 1px solid var(--border-silver);
+      padding-top: 1rem;
+    }
+
+    .tribute-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F3DFA2, #D4AF37);
+      color: #070B16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .tribute-author h4 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--gold-light);
+    }
+
+    .tribute-author span {
+      font-size: 0.8rem;
+      color: var(--silver-dim);
+    }
+
+    /* Wishes Wall */
+    .wishes-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-silver);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 3.5vw, 2.4rem);
+      backdrop-filter: blur(12px);
+    }
+
+    .wish-form {
+      display: grid;
+      grid-template-columns: 1fr 2fr auto;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (max-width: 780px) {
+      .wish-form { grid-template-columns: 1fr; }
+    }
+
+    .wish-input {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius-sm);
+      background: rgba(7, 11, 22, 0.75);
+      border: 1px solid var(--border-silver);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .wish-input::placeholder { color: var(--silver-dim); }
+
+    .wishes-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .wish-item {
+      background: rgba(7, 11, 22, 0.65);
+      border: 1px solid var(--border-silver);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+    }
+
+    .wish-item p {
+      font-size: 0.9rem;
+      color: var(--silver);
+      margin-bottom: 0.5rem;
+    }
+
+    .wish-item .wish-meta {
+      font-size: 0.78rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       LIGHTBOX MODAL
+       ===================================================================== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      background: rgba(4, 7, 15, 0.94);
+      backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-dialog {
+      position: relative;
+      width: 100%;
+      max-width: 860px;
+      background: #0E162B;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.75);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lightbox-stage {
+      position: relative;
+      background: #070B16;
+      min-height: 280px;
+      max-height: 68vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 68vh;
+      object-fit: contain;
+    }
+
+    .lightbox-stage .photo-placeholder {
+      position: relative;
+      min-height: 320px;
+      width: 100%;
+      border: none;
+    }
+
+    .lightbox-close, .lightbox-nav {
+      position: absolute;
+      z-index: 5;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(7, 11, 22, 0.85);
+      border: 1px solid var(--border-gold);
+      color: #FFFFFF;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .lightbox-close:hover, .lightbox-nav:hover {
+      background: var(--gold);
+      color: #070B16;
+    }
+    .lightbox-close { top: 0.75rem; right: 0.75rem; }
+    .lightbox-nav { top: 50%; transform: translateY(-50%); }
+    .lightbox-prev { left: 0.75rem; }
+    .lightbox-next { right: 0.75rem; }
+
+    .lightbox-footer {
+      padding: 1.1rem 1.4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-top: 1px solid var(--border-silver);
+    }
+
+    .lightbox-footer h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      color: #FFFFFF;
+      margin-bottom: 0.2rem;
+    }
+
+    .lightbox-footer p {
+      font-size: 0.88rem;
+      color: var(--silver-dim);
+    }
+
+    .lightbox-label {
+      padding: 0.26rem 0.75rem;
+      border-radius: var(--radius-pill);
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* =====================================================================
+       FOOTER
+       ===================================================================== */
+    .footer {
+      text-align: center;
+      padding: 2.5rem 1.25rem 3.5rem;
+      color: var(--silver-dim);
+      font-size: 0.9rem;
+    }
+
+    .footer-rule {
+      width: min(280px, 70%);
+      height: 1px;
+      margin: 0 auto 1.5rem;
+      background: linear-gradient(90deg, transparent, var(--silver-dim), var(--gold), var(--silver-dim), transparent);
+    }
+
+    .footer strong {
+      font-family: var(--font-display);
+      color: var(--gold-light);
+      font-size: 1.12rem;
+      display: block;
+      margin: 0.35rem 0;
+    }
+  </style>
+</head>
+<body class="gate-locked">
+
+  <!-- Ambient Starfield Canvas (Main Page) -->
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <!-- Global Celebration Confetti Canvas -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- =====================================================================
+       PART 1: OPENING GAME GATE ("Catch 25 Silver Moments")
+       ===================================================================== -->
+  <section id="gameGate" class="game-gate" aria-label="Catch 25 Silver Moments Game">
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="gate-top">
+      <div class="gate-badge" id="gateDateBadge">23 December 2001 — 23 December 2026</div>
+      <h1 class="gate-title">Catch 25 Silver Moments</h1>
+      <p class="gate-subtitle">Tap or click the rising silver hearts, glowing lanterns, and golden rings to unlock Mom &amp; Amjad Hussain's Silver Jubilee.</p>
+      <div class="gate-legend" aria-hidden="true">
+        <span>🤍 Silver Heart (+1)</span>
+        <span>🏮 Lantern (+1)</span>
+        <span>💍 Golden Ring (+3 Bonus)</span>
+      </div>
+    </div>
+
+    <div id="gateUnlockBanner" class="gate-unlock-banner" aria-live="polite">
+      <div class="unlock-card">
+        <div class="unlock-eyebrow">✦ 25th Silver Jubilee ✦</div>
+        <h2 id="unlockTitle">Happy 25th Anniversary, Mom &amp; Dad!</h2>
+        <div class="unlock-dedication" id="unlockDedication">From Ayan Hussain &amp; Rehan Hussain</div>
+      </div>
+    </div>
+
+    <div class="gate-bottom">
+      <div class="gate-progress-card">
+        <div class="gate-progress-meta">
+          <span class="gate-years-label" id="gateScoreLabel">0 / 25 Silver Moments</span>
+          <span class="gate-catch-label" id="gateCaughtLabel">0 caught</span>
+        </div>
+        <div class="gate-track" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" id="gateProgressBar">
+          <div class="gate-fill" id="gateFill"></div>
+        </div>
+      </div>
+      <div class="gate-actions">
+        <button type="button" class="gate-btn gate-btn-ghost" id="gateSoundBtn" aria-pressed="true">
+          <span id="gateSoundIcon">🔊</span>
+          <span id="gateSoundText">Sound &amp; Melody On</span>
+        </button>
+        <button type="button" class="gate-btn gate-btn-skip" id="gateSkipBtn">
+          Skip to Celebration →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Control Bar (Appears after unlocking) -->
+  <nav class="floating-bar" id="floatingBar" aria-label="Celebration Controls">
+    <button type="button" class="bar-btn" id="replayGameBtn" title="Replay Opening Game">
+      <span>🎮</span>
+      <span class="bar-label">Replay Game</span>
+    </button>
+    <button type="button" class="bar-btn" id="confettiBtn" title="Launch Confetti">
+      <span>🎉</span>
+      <span class="bar-label">Confetti</span>
+    </button>
+    <button type="button" class="bar-btn" id="barMusicBtn" title="Toggle Music & Sound" aria-pressed="true">
+      <span id="barMusicIcon">🔊</span>
+      <span class="bar-label" id="barMusicLabel">Music</span>
+    </button>
+  </nav>
+
+  <!-- =====================================================================
+       PART 2: MAIN SILVER JUBILEE WEBSITE
+       ===================================================================== -->
+  <main class="main-site">
+
+    <!-- 1. HERO SECTION (Animated Silver Jubilee Crest — No Photo Tags) -->
+    <header class="hero">
+      <div class="hero-inner reveal in-view">
+        <div class="hero-date-pill" id="heroDatePill">23 December 2001 — 23 December 2026</div>
+
+        <!-- Ornamental Animated Silver & Gold "25" Crest SVG -->
+        <div class="jubilee-crest-wrap">
+          <svg viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="25th Silver Jubilee Crest">
+            <defs>
+              <linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3DFA2" />
+                <stop offset="50%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#9B7B20" />
+              </linearGradient>
+              <linearGradient id="gSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" />
+                <stop offset="50%" stop-color="#CBD5E1" />
+                <stop offset="100%" stop-color="#64748B" />
+              </linearGradient>
+            </defs>
+            <path d="M58 136 C20 112, 18 56, 54 28" stroke="url(#gGold)" stroke-width="2" stroke-linecap="round" />
+            <path d="M162 136 C200 112, 202 56, 166 28" stroke="url(#gGold)" stroke-width="2" stroke-linecap="round" />
+            <circle cx="110" cy="86" r="56" stroke="url(#gSilver)" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7" />
+            <circle cx="110" cy="86" r="49" stroke="url(#gGold)" stroke-width="2" fill="rgba(14,22,43,0.65)" />
+            <path d="M110 10 L113.5 20.5 L124 24 L113.5 27.5 L110 38 L106.5 27.5 L96 24 L106.5 20.5 Z" fill="url(#gGold)" />
+            <text x="110" y="99" text-anchor="middle" font-family="Cinzel, Playfair Display, serif" font-size="46" font-weight="700" fill="url(#gGold)">25</text>
+            <text x="110" y="118" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="600" letter-spacing="4" fill="#E2E8F0">YEARS</text>
+          </svg>
+        </div>
+
+        <div class="hero-eyebrow">Happy 25th Silver Jubilee Anniversary</div>
+        <h1 class="hero-title" id="heroTitle">Mom &amp; Amjad Hussain</h1>
+        <p class="hero-subtitle" id="heroSubtitle">Celebrating twenty-five luminous years of love, prayers, strength, and togetherness.</p>
+
+        <div class="hero-dedication-badge" id="heroDedication">
+          <span>✦</span>
+          <span>With love, from their sons — <strong>Ayan Hussain &amp; Rehan Hussain</strong></span>
+          <span>✦</span>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#gallery" class="btn-gold">Our 5 Cherished Memories ↓</a>
+          <a href="#letter" class="btn-outline">Read Our Letter</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. LIVE TICKING ANNIVERSARY COUNTER -->
+    <section class="section" aria-label="Live Anniversary Counter">
+      <div class="container">
+        <div class="counter-card reveal">
+          <div class="eyebrow">Every Moment Counted</div>
+          <h2 class="section-title" style="margin-bottom: 0.35rem;">25 Years of Blessings</h2>
+          <p class="section-desc">Counting live since December 23, 2001 — celebrating our Silver Jubilee on December 23, 2026</p>
+
+          <div class="counter-grid">
+            <div class="counter-box">
+              <div class="counter-num" id="cntYears">25</div>
+              <div class="counter-label">Years</div>
+            </div>
+            <div class="counter-box">
+              <div class="counter-num" id="cntMonths">0</div>
+              <div class="counter-label">Months</div>
+            </div>
+            <div class="counter-box">
+              <div class="counter-num" id="cntDays">0</div>
+              <div class="counter-label">Days</div>
+            </div>
+            <div class="counter-box">
+              <div class="counter-num" id="cntHours">00</div>
+              <div class="counter-label">Hours</div>
+            </div>
+            <div class="counter-box">
+              <div class="counter-num" id="cntMinutes">00</div>
+              <div class="counter-label">Minutes</div>
+            </div>
+            <div class="counter-box">
+              <div class="counter-num" id="cntSeconds">00</div>
+              <div class="counter-label">Seconds</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STRICTLY 5 PHOTO SLOTS GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Curated Keepsakes</div>
+          <h2 class="section-title">Our 5 Cherished Memories</h2>
+          <p class="section-desc">Five timeless frames capturing Mom &amp; Papa, our entire family, and our special bond with both of you.</p>
+        </div>
+
+        <div class="gallery-filters reveal" role="tablist" aria-label="Filter the 5 photos">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+          <button type="button" class="filter-btn" data-filter="couple" role="tab" aria-selected="false">Mom &amp; Dad (2)</button>
+          <button type="button" class="filter-btn" data-filter="family" role="tab" aria-selected="false">All Family (1)</button>
+          <button type="button" class="filter-btn" data-filter="mummy" role="tab" aria-selected="false">With Mummy (1)</button>
+          <button type="button" class="filter-btn" data-filter="papa" role="tab" aria-selected="false">With Papa (1)</button>
+        </div>
+
+        <p class="gallery-note reveal">
+          <strong>GitHub Pages Tip:</strong> Place your 5 photos inside the <code>images/</code> folder with the exact filenames shown on each card below, or click <strong>Preview Photo</strong> on any card to test a photo right now from your device.
+        </p>
+
+        <div class="five-photo-grid reveal" id="fivePhotoGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. HEARTFELT ANNIVERSARY LETTER -->
+    <section class="section" id="letter">
+      <div class="container">
+        <article class="letter-card reveal">
+          <div class="letter-seal" aria-hidden="true">25</div>
+          <h2 class="letter-salutation" id="letterSalutation">Dear Mummy &amp; Papa,</h2>
+          <div class="letter-body" id="letterBody"></div>
+          <div class="letter-signoff">
+            <div class="closing" id="letterClosing">Forever yours, With all our love &amp; duas,</div>
+            <div class="sons" id="letterSons">Your sons — Ayan Hussain &amp; Rehan Hussain</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. 25-YEAR JOURNEY TIMELINE (Text-Only, No Extra Photos) -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">2001 — 2026</div>
+          <h2 class="section-title">25-Year Journey Timeline</h2>
+          <p class="section-desc">A quarter century of grace, faith, and milestones written side by side.</p>
+        </div>
+        <div class="timeline" id="timelineContainer"></div>
+      </div>
+    </section>
+
+    <!-- 6. TRIBUTES FROM THEIR SONS & FAMILY WISHES WALL -->
+    <section class="section" id="tributes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">From Their Sons</div>
+          <h2 class="section-title">Tributes &amp; Family Wishes</h2>
+          <p class="section-desc">Words from the heart, from Ayan Hussain &amp; Rehan Hussain — plus a keepsake wall for family blessings.</p>
+        </div>
+
+        <div class="tributes-grid reveal" id="tributesGrid"></div>
+
+        <div class="wishes-panel reveal">
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.35rem; text-align: center;">Leave an Anniversary Wish</h3>
+          <p style="font-size: 0.88rem; color: var(--silver-dim); text-align: center; margin-bottom: 1.35rem;">Your message is saved right in this browser as a Silver Jubilee keepsake.</p>
+          <form class="wish-form" id="wishForm">
+            <input type="text" class="wish-input" id="wishName" placeholder="Your name" required maxlength="60" aria-label="Your name" />
+            <input type="text" class="wish-input" id="wishMessage" placeholder="Write a blessing or wish for Mom & Papa…" required maxlength="240" aria-label="Your anniversary wish" />
+            <button type="submit" class="btn-gold" style="padding: 0.8rem 1.5rem;">Post Wish</button>
+          </form>
+          <div class="wishes-list" id="wishesList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="footer">
+      <div class="footer-rule"></div>
+      <div style="letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.76rem; color: var(--silver-muted);">
+        23 December 2001 — 23 December 2026 • Silver Jubilee
+      </div>
+      <strong id="footerTitle">Happy 25th Anniversary, Mom &amp; Amjad Hussain</strong>
+      <p id="footerSons">With love, from their sons — Ayan Hussain &amp; Rehan Hussain</p>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       LIGHTBOX MODAL
+       ===================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <div class="lightbox-stage" id="lightboxStage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+        <div id="lightboxMedia" style="width: 100%; display: flex; align-items: center; justify-content: center;"></div>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h3 id="lightboxTitle">Title</h3>
+          <p id="lightboxCaption">Caption</p>
+        </div>
+        <span class="lightbox-label" id="lightboxLabel">Label</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       SINGLE EASY-TO-EDIT CONFIGURATION OBJECT
+       Personalize names, dates, messages, and photo paths here.
+       ===================================================================== */
+    const CONFIG = {
+      coupleDisplayName: "Mom & Amjad Hussain",
+      coupleShort: "Mom & Dad",
+      sonsDisplay: "Ayan Hussain & Rehan Hussain",
+      weddingDateISO: "2001-12-23T00:00:00",
+      dateRangeLabel: "23 December 2001 — 23 December 2026",
+      heroSubtitle: "Celebrating twenty-five luminous years of love, prayers, strength, and togetherness.",
+
+      letterSalutation: "Dear Mummy & Papa,",
+      letterParagraphs: [
+        "Happy 25th Wedding Anniversary! Twenty-five years ago on December 23, 2001, you began a blessed journey together—and every day since, you have turned ordinary moments into a home full of warmth, patience, and grace.",
+        "Mummy, thank you for your endless prayers, gentle strength, and the love that holds our family close. Papa, thank you for your quiet wisdom, tireless hard work, and the steadiness that has always been our safe shelter.",
+        "Watching both of you walk side by side through every season has taught us what true partnership, respect, and unconditional love look like. Everything good in us began with the example the two of you set.",
+        "On this Silver Jubilee, we pray that Almighty blesses you both with radiant health, deep peace, long years of laughter, and many more beautiful memories together."
+      ],
+      letterClosing: "Forever yours, With all our love & duas,",
+      letterSonsSignoff: "Your sons — Ayan Hussain & Rehan Hussain",
+
+      // STRICTLY 5 PHOTO SLOTS ONLY
+      photos: [
+        {
+          slot: 1,
+          src: "images/WhatsApp Image 2026-12-23 at 8.34.28 PM (3).jpeg",
+          category: "couple",
+          label: "Mom & Dad Alone (1/2)",
+          title: "Two Hearts, One Soul",
+          caption: "Where our family's beautiful story began — Mom & Papa."
+        },
+        {
+          slot: 2,
+          src: "images/WhatsApp Image 2026-12-23 at 8.34.28 PM (4).jpeg",
+          category: "couple",
+          label: "Mom & Dad Alone (2/2)",
+          title: "25 Years of Grace",
+          caption: "Still hand in hand, stronger and brighter after a silver quarter-century."
+        },
+        {
+          slot: 3,
+          src: "images/WhatsApp Image 2026-12-23 at 8.34.28 PM.jpeg",
+          category: "family",
+          label: "All Family",
+          title: "Our Whole World Together",
+          caption: "Every laugh, blessing, and celebration feels complete when we are all together.",
+          featuredWide: true
+        },
+        {
+          slot: 4,
+          src: "images/WhatsApp Image 2026-12-23 at 8.34.28 PM (1).jpeg",
+          category: "mummy",
+          label: "Ayan with Mummy",
+          title: "With Mummy",
+          caption: "Her warmth, prayers, and endless love — forever grateful to be your son."
+        },
+        {
+          slot: 5,
+          src: "images/WhatsApp Image 2026-12-23 at 8.34.28 PM (2).jpeg",
+          category: "papa",
+          label: "Ayan with Papa",
+          title: "With Papa",
+          caption: "His strength, wisdom, and quiet guidance — proud to walk in your footsteps."
+        }
+      ],
+
+      // Text-only 25-year journey timeline
+      timeline: [
+        {
+          year: "23 Dec 2001",
+          icon: "💍",
+          title: "The Sacred Beginning",
+          description: "Mom & Amjad Hussain began their lifelong journey together, uniting two families with love and duas."
+        },
+        {
+          year: "2006",
+          icon: "🏡",
+          title: "Building a Warm Home",
+          description: "Turning every corner into a sanctuary of kindness, hospitality, and cherished family traditions."
+        },
+        {
+          year: "2011",
+          icon: "✨",
+          title: "A Decade of Devotion",
+          description: "Ten years stronger—supporting each other's dreams with quiet faith and unwavering partnership."
+        },
+        {
+          year: "2018",
+          icon: "🌟",
+          title: "Guiding Our Steps",
+          description: "Raising Ayan Hussain & Rehan Hussain with values of respect, courage, humility, and gratitude."
+        },
+        {
+          year: "23 Dec 2026",
+          icon: "🥂",
+          title: "25 Years — Silver Jubilee",
+          description: "A quarter century of love, laughter, and grace—and the brightest chapters are still ahead."
+        }
+      ],
+
+      // Dedicated Tributes from Their Sons
+      tributes: [
+        {
+          initials: "AH",
+          author: "Ayan Hussain",
+          role: "Son",
+          quote: "Mummy and Papa, your 25 years together are the greatest blessing of my life. Thank you for always being my strength, my prayers, and my safe place to return home to."
+        },
+        {
+          initials: "RH",
+          author: "Rehan Hussain",
+          role: "Son",
+          quote: "Happy Silver Jubilee to the two people who taught us what real love, patience, and family mean. May your journey together always shine with health, peace, and endless smiles."
+        }
+      ],
+
+      // Starter Wishes for the localStorage Wishes Wall
+      starterWishes: [
+        {
+          name: "Ayan Hussain",
+          message: "Happy 25th Anniversary, Mummy & Papa! May Almighty always keep you smiling together."
+        },
+        {
+          name: "Rehan Hussain",
+          message: "So proud to be your son. Wishing you both a lifetime of health, peace, and Silver-to-Golden joy!"
+        }
+      ],
+
+      gameKeywords: ["Love", "Trust", "25 Years", "Family", "Blessings", "Laughter", "Togetherness", "Respect", "Grace"]
+    };
+
+    /* =====================================================================
+       WEB AUDIO API — CHIMES & GENTLE MUSIC-BOX MELODY
+       ===================================================================== */
+    const AudioEngine = {
+      enabled: true,
+      ctx: null,
+      melodyTimer: null,
+      noteIdx: 0,
+      melody: [523.25, 659.25, 783.99, 659.25, 587.33, 659.25, 783.99, 1046.5, 880, 783.99, 659.25, 587.33],
+
+      ensure() {
+        if (!this.ctx && (window.AudioContext || window.webkitAudioContext)) {
+          this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (this.ctx && this.ctx.state === "suspended") {
+          this.ctx.resume().catch(() => {});
+        }
+      },
+
+      playChime(bonus = false) {
+        if (!this.enabled) return;
+        try {
+          this.ensure();
+          if (!this.ctx) return;
+          const now = this.ctx.currentTime;
+          const freqs = bonus ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880];
+          freqs.forEach((f, i) => {
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = i % 2 === 0 ? "sine" : "triangle";
+            osc.frequency.setValueAtTime(f, now + i * 0.05);
+            gain.gain.setValueAtTime(0.0001, now + i * 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.08, now + i * 0.05 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.05 + 0.42);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now + i * 0.05);
+            osc.stop(now + i * 0.05 + 0.45);
+          });
+        } catch (e) {}
+      },
+
+      playCelebration() {
+        if (!this.enabled) return;
+        try {
+          this.ensure();
+          if (!this.ctx) return;
+          const now = this.ctx.currentTime;
+          [261.63, 329.63, 392.0, 493.88, 523.25, 659.25, 783.99].forEach((f, i) => {
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(f, now + i * 0.07);
+            gain.gain.setValueAtTime(0.0001, now + i * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.07, now + i * 0.07 + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.07 + 1.5);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now + i * 0.07);
+            osc.stop(now + i * 0.07 + 1.55);
+          });
+        } catch (e) {}
+      },
+
+      startMelody() {
+        if (this.melodyTimer || !this.enabled) return;
+        this.melodyTimer = setInterval(() => {
+          if (!this.enabled || !this.ctx || this.ctx.state !== "running") return;
+          try {
+            const now = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(this.melody[this.noteIdx % this.melody.length], now);
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.025, now + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.9);
+            this.noteIdx += 1;
+          } catch (e) {}
+        }, 720);
+      },
+
+      toggle() {
+        this.enabled = !this.enabled;
+        if (this.enabled) {
+          this.ensure();
+          this.startMelody();
+        }
+        const icon = this.enabled ? "🔊" : "🔇";
+        document.getElementById("gateSoundIcon").textContent = icon;
+        document.getElementById("gateSoundText").textContent = this.enabled ? "Sound & Melody On" : "Sound Muted";
+        document.getElementById("gateSoundBtn").setAttribute("aria-pressed", String(this.enabled));
+        document.getElementById("barMusicIcon").textContent = icon;
+        document.getElementById("barMusicBtn").setAttribute("aria-pressed", String(this.enabled));
+      }
+    };
+
+    /* =====================================================================
+       AMBIENT STARFIELD & GLOBAL CONFETTI
+       ===================================================================== */
+    const AmbientStars = {
+      canvas: null, ctx: null, stars: [], w: 0, h: 0,
+      init() {
+        this.canvas = document.getElementById("ambientCanvas");
+        this.ctx = this.canvas.getContext("2d");
+        this.resize();
+        window.addEventListener("resize", () => this.resize());
+        requestAnimationFrame(() => this.loop());
+      },
+      resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        this.w = window.innerWidth;
+        this.h = window.innerHeight;
+        this.canvas.width = this.w * dpr;
+        this.canvas.height = this.h * dpr;
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(90, Math.floor((this.w * this.h) / 14000));
+        this.stars = Array.from({ length: count }, () => ({
+          x: Math.random() * this.w,
+          y: Math.random() * this.h,
+          r: 0.6 + Math.random() * 1.6,
+          p: Math.random() * Math.PI * 2,
+          s: 0.01 + Math.random() * 0.02
+        }));
+      },
+      loop() {
+        this.ctx.clearRect(0, 0, this.w, this.h);
+        for (const s of this.stars) {
+          s.p += s.s;
+          const a = 0.2 + 0.55 * Math.abs(Math.sin(s.p));
+          this.ctx.fillStyle = `rgba(226, 232, 240, ${a.toFixed(2)})`;
+          this.ctx.beginPath();
+          this.ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          this.ctx.fill();
+        }
+        requestAnimationFrame(() => this.loop());
+      }
+    };
+
+    const Confetti = {
+      canvas: null, ctx: null, particles: [], raf: null,
+      init() {
+        this.canvas = document.getElementById("confettiCanvas");
+        this.ctx = this.canvas.getContext("2d");
+        this.resize();
+        window.addEventListener("resize", () => this.resize());
+      },
+      resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        this.canvas.width = window.innerWidth * dpr;
+        this.canvas.height = window.innerHeight * dpr;
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      },
+      burst(count = 110, ox = window.innerWidth / 2, oy = window.innerHeight * 0.35) {
+        const palette = ["#F3DFA2", "#D4AF37", "#E2E8F0", "#FFFFFF", "#CBD5E1"];
+        for (let i = 0; i < count; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const spd = 3 + Math.random() * 9.5;
+          this.particles.push({
+            x: ox, y: oy,
+            vx: Math.cos(a) * spd, vy: Math.sin(a) * spd - 3.5,
+            size: 4 + Math.random() * 7,
+            color: palette[Math.floor(Math.random() * palette.length)],
+            rot: Math.random() * 360,
+            rs: (Math.random() - 0.5) * 10,
+            life: 1,
+            decay: 0.008 + Math.random() * 0.008
+          });
+        }
+        if (!this.raf) this.loop();
+      },
+      loop() {
+        this.ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        this.particles = this.particles.filter(p => p.life > 0.02);
+        for (const p of this.particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.16;
+          p.rot += p.rs;
+          p.life -= p.decay;
+          this.ctx.save();
+          this.ctx.globalAlpha = Math.max(0, p.life);
+          this.ctx.translate(p.x, p.y);
+          this.ctx.rotate((p.rot * Math.PI) / 180);
+          this.ctx.fillStyle = p.color;
+          this.ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+          this.ctx.restore();
+        }
+        this.raf = this.particles.length ? requestAnimationFrame(() => this.loop()) : null;
+      }
+    };
+
+    /* =====================================================================
+       PART 1: "CATCH 25 SILVER MOMENTS" GAME GATE
+       ===================================================================== */
+    const Game = {
+      gate: null, canvas: null, ctx: null,
+      w: 0, h: 0, stars: [], items: [], sparks: [], floaters: [],
+      score: 0, caught: 0, target: 25,
+      running: false, unlocked: false, raf: null, lastSpawn: 0,
+
+      init() {
+        this.gate = document.getElementById("gameGate");
+        this.canvas = document.getElementById("gameCanvas");
+        this.ctx = this.canvas.getContext("2d");
+        this.resize();
+        window.addEventListener("resize", () => this.resize());
+
+        this.canvas.addEventListener("pointerdown", (e) => {
+          AudioEngine.ensure();
+          AudioEngine.startMelody();
+          const rect = this.canvas.getBoundingClientRect();
+          this.tap(e.clientX - rect.left, e.clientY - rect.top);
+        });
+
+        document.getElementById("gateSoundBtn").addEventListener("click", () => AudioEngine.toggle());
+        document.getElementById("gateSkipBtn").addEventListener("click", () => this.unlock(true));
+        document.getElementById("replayGameBtn").addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          this.start();
+        });
+
+        this.start();
+      },
+
+      resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        this.w = window.innerWidth;
+        this.h = window.innerHeight;
+        this.canvas.width = this.w * dpr;
+        this.canvas.height = this.h * dpr;
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(110, Math.floor((this.w * this.h) / 10000));
+        this.stars = Array.from({ length: count }, () => ({
+          x: Math.random() * this.w, y: Math.random() * this.h,
+          r: 0.7 + Math.random() * 1.9, p: Math.random() * Math.PI * 2, s: 0.015 + Math.random() * 0.025
+        }));
+      },
+
+      start() {
+        this.score = 0; this.caught = 0;
+        this.items = []; this.sparks = []; this.floaters = [];
+        this.unlocked = false; this.running = true; this.lastSpawn = 0;
+        this.updateUI();
+        document.getElementById("gateUnlockBanner").classList.remove("show");
+        this.gate.classList.remove("unlocked");
+        document.body.classList.add("gate-locked");
+        document.getElementById("floatingBar").classList.remove("visible");
+        for (let i = 0; i < 6; i++) this.spawn(this.h * (0.35 + Math.random() * 0.5));
+        if (!this.raf) this.raf = requestAnimationFrame((ts) => this.loop(ts));
+      },
+
+      spawn(customY = null) {
+        const r = Math.random();
+        let kind = "heart", val = 1, emoji = "🤍";
+        if (r > 0.80) { kind = "ring"; val = 3; emoji = "💍"; }
+        else if (r > 0.45) { kind = "lantern"; val = 1; emoji = "🏮"; }
+        const rad = 28;
+        const baseX = rad + 20 + Math.random() * Math.max(80, this.w - (rad + 20) * 2);
+        this.items.push({
+          x: baseX, baseX,
+          y: customY !== null ? customY : this.h + 40,
+          rad, kind, val, emoji,
+          speed: 1.0 + Math.random() * 1.15,
+          amp: 14 + Math.random() * 18,
+          freq: 0.0012 + Math.random() * 0.001,
+          phase: Math.random() * Math.PI * 2
+        });
+      },
+
+      tap(tx, ty) {
+        if (!this.running || this.unlocked) return;
+        for (let i = this.items.length - 1; i >= 0; i--) {
+          const it = this.items[i];
+          const dx = tx - it.x, dy = ty - it.y;
+          if (dx * dx + dy * dy <= (it.rad + 18) ** 2) {
+            this.items.splice(i, 1);
+            this.caught += 1;
+            this.score = Math.min(this.target, this.score + it.val);
+            this.updateUI();
+            AudioEngine.playChime(it.val >= 3);
+            const kw = CONFIG.gameKeywords[Math.floor(Math.random() * CONFIG.gameKeywords.length)];
+            this.floaters.push({ x: it.x, y: it.y, text: `+${it.val} ${kw}`, life: 1 });
+            for (let k = 0; k < (it.val >= 3 ? 22 : 12); k++) {
+              const a = Math.random() * Math.PI * 2;
+              const s = 1.5 + Math.random() * 5;
+              this.sparks.push({
+                x: it.x, y: it.y, vx: Math.cos(a) * s, vy: Math.sin(a) * s,
+                r: 2 + Math.random() * 3, color: it.val >= 3 ? "#F3DFA2" : "#E2E8F0", life: 1
+              });
+            }
+            if (this.score >= this.target) this.unlock(false);
+            return;
+          }
+        }
+      },
+
+      updateUI() {
+        const pct = Math.min(100, (this.score / this.target) * 100);
+        document.getElementById("gateScoreLabel").textContent = `${this.score} / ${this.target} Silver Moments`;
+        document.getElementById("gateCaughtLabel").textContent = `${this.caught} caught`;
+        document.getElementById("gateFill").style.width = `${pct}%`;
+        document.getElementById("gateProgressBar").setAttribute("aria-valuenow", String(this.score));
+      },
+
+      unlock(skipped) {
+        if (this.unlocked) return;
+        this.unlocked = true;
+        this.score = this.target;
+        this.updateUI();
+        if (!skipped) {
+          AudioEngine.playCelebration();
+          document.getElementById("gateUnlockBanner").classList.add("show");
+          Confetti.burst(130, this.w / 2, this.h * 0.4);
+          setTimeout(() => Confetti.burst(80, this.w * 0.25, this.h * 0.35), 260);
+          setTimeout(() => Confetti.burst(80, this.w * 0.75, this.h * 0.35), 420);
+        }
+        setTimeout(() => {
+          this.gate.classList.add("unlocked");
+          document.body.classList.remove("gate-locked");
+          document.getElementById("floatingBar").classList.add("visible");
+          this.running = false;
+          if (this.raf) { cancelAnimationFrame(this.raf); this.raf = null; }
+          observeReveals();
+        }, skipped ? 100 : 1900);
+      },
+
+      loop(ts) {
+        if (!this.running) { this.raf = null; return; }
+        const ctx = this.ctx;
+        ctx.clearRect(0, 0, this.w, this.h);
+
+        for (const s of this.stars) {
+          s.p += s.s;
+          ctx.fillStyle = `rgba(226,232,240,${(0.25 + 0.65 * Math.abs(Math.sin(s.p))).toFixed(2)})`;
+          ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+        }
+
+        if (!this.unlocked && ts - this.lastSpawn > 650 && this.items.length < 14) {
+          this.spawn(); this.lastSpawn = ts;
+        }
+
+        for (let i = this.items.length - 1; i >= 0; i--) {
+          const it = this.items[i];
+          it.y -= it.speed;
+          it.x = it.baseX + Math.sin(ts * it.freq + it.phase) * it.amp;
+          if (it.y < -55) { this.items.splice(i, 1); continue; }
+
+          ctx.save();
+          ctx.shadowColor = it.val >= 3 ? "#D4AF37" : "#E2E8F0";
+          ctx.shadowBlur = 20;
+          ctx.beginPath();
+          ctx.arc(it.x, it.y, it.rad, 0, Math.PI * 2);
+          ctx.fillStyle = it.val >= 3 ? "rgba(212,175,55,0.22)" : "rgba(226,232,240,0.14)";
+          ctx.fill();
+          ctx.lineWidth = 1.5;
+          ctx.strokeStyle = it.val >= 3 ? "#F3DFA2" : "rgba(226,232,240,0.6)";
+          ctx.stroke();
+          ctx.font = "28px sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(it.emoji, it.x, it.y + 1);
+          ctx.restore();
+        }
+
+        for (let i = this.sparks.length - 1; i >= 0; i--) {
+          const sp = this.sparks[i];
+          sp.x += sp.vx; sp.y += sp.vy; sp.vy += 0.08; sp.life -= 0.025;
+          if (sp.life <= 0) { this.sparks.splice(i, 1); continue; }
+          ctx.save(); ctx.globalAlpha = sp.life; ctx.fillStyle = sp.color;
+          ctx.beginPath(); ctx.arc(sp.x, sp.y, sp.r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        }
+
+        for (let i = this.floaters.length - 1; i >= 0; i--) {
+          const f = this.floaters[i];
+          f.y -= 1.4; f.life -= 0.022;
+          if (f.life <= 0) { this.floaters.splice(i, 1); continue; }
+          ctx.save(); ctx.globalAlpha = f.life;
+          ctx.font = "600 16px 'Cinzel', serif"; ctx.textAlign = "center";
+          ctx.fillStyle = "#F3DFA2"; ctx.fillText(f.text, f.x, f.y); ctx.restore();
+        }
+
+        this.raf = requestAnimationFrame((next) => this.loop(next));
+      }
+    };
+
+    /* =====================================================================
+       LIVE TICKING ANNIVERSARY COUNTER
+       ===================================================================== */
+    function updateCounter() {
+      const start = new Date(CONFIG.weddingDateISO);
+      const now = new Date();
+      let years = now.getFullYear() - start.getFullYear();
+      let months = now.getMonth() - start.getMonth();
+      let days = now.getDate() - start.getDate();
+      if (days < 0) {
+        months -= 1;
+        days += new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+      }
+      if (months < 0) { years -= 1; months += 12; }
+      document.getElementById("cntYears").textContent = String(Math.max(0, years));
+      document.getElementById("cntMonths").textContent = String(Math.max(0, months));
+      document.getElementById("cntDays").textContent = String(Math.max(0, days));
+      document.getElementById("cntHours").textContent = String(now.getHours()).padStart(2, "0");
+      document.getElementById("cntMinutes").textContent = String(now.getMinutes()).padStart(2, "0");
+      document.getElementById("cntSeconds").textContent = String(now.getSeconds()).padStart(2, "0");
+    }
+
+    /* =====================================================================
+       STRICTLY 5 PHOTO SLOTS GALLERY, FILTERS, LOCAL PREVIEW & LIGHTBOX
+       ===================================================================== */
+    const Gallery = {
+      currentFilter: "all",
+      lightboxIdx: 0,
+
+      escape(s) {
+        return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+      },
+
+      placeholderHTML(p) {
+        return `
+          <div class="photo-placeholder">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="8" width="36" height="32" rx="5"></rect>
+              <circle cx="17" cy="19" r="3.5"></circle>
+              <path d="m8 34 10-10 7 7 6-6 9 9"></path>
+            </svg>
+            <div class="placeholder-slot-title">Photo ${p.slot} of 5 — ${this.escape(p.label)}</div>
+            <div style="font-size: 0.78rem; color: #94A3B8;">Add your image file at:</div>
+            <div class="placeholder-path">${this.escape(p.src)}</div>
+          </div>
+        `;
+      },
+
+      render() {
+        const grid = document.getElementById("fivePhotoGrid");
+        grid.innerHTML = "";
+        CONFIG.photos.forEach((p, idx) => {
+          const card = document.createElement("article");
+          card.className = `photo-card${p.featuredWide ? " featured-wide" : ""}`;
+          if (this.currentFilter !== "all" && p.category !== this.currentFilter) {
+            card.classList.add("hidden-slot");
+          }
+
+          const frame = document.createElement("div");
+          frame.className = "photo-frame";
+          frame.setAttribute("role", "button");
+          frame.setAttribute("tabindex", "0");
+          frame.setAttribute("aria-label", `Open Photo ${p.slot} of 5: ${p.title}`);
+
+          const badge = document.createElement("span");
+          badge.className = "slot-badge";
+          badge.textContent = `${p.slot}/5 • ${p.label}`;
+          frame.appendChild(badge);
+
+          const img = document.createElement("img");
+          img.src = p.previewUrl || p.src;
+          img.alt = `${p.title} — ${p.label}`;
+          img.loading = "lazy";
+          img.onerror = () => {
+            p._missing = true;
+            img.remove();
+            const wrap = document.createElement("div");
+            wrap.innerHTML = this.placeholderHTML(p);
+            frame.appendChild(wrap.firstElementChild);
+          };
+          img.onload = () => { p._missing = false; };
+          frame.appendChild(img);
+
+          frame.addEventListener("click", () => this.openLightbox(idx));
+          frame.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.openLightbox(idx); }
+          });
+
+          const footer = document.createElement("div");
+          footer.className = "photo-footer";
+          footer.innerHTML = `
+            <div class="photo-meta">
+              <h3>${this.escape(p.title)}</h3>
+              <p>${this.escape(p.caption)}</p>
+            </div>
+          `;
+
+          const lbl = document.createElement("label");
+          lbl.className = "preview-local-btn";
+          lbl.textContent = p.previewUrl ? "Change Photo" : "Preview Photo";
+          const input = document.createElement("input");
+          input.type = "file";
+          input.accept = "image/*";
+          input.className = "sr-only";
+          input.addEventListener("change", (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            if (p.previewUrl) URL.revokeObjectURL(p.previewUrl);
+            p.previewUrl = URL.createObjectURL(file);
+            p._missing = false;
+            this.render();
+          });
+          lbl.appendChild(input);
+          footer.appendChild(lbl);
+
+          card.appendChild(frame);
+          card.appendChild(footer);
+          grid.appendChild(card);
+        });
+      },
+
+      init() {
+        this.render();
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            document.querySelectorAll(".filter-btn").forEach(b => {
+              b.classList.remove("active");
+              b.setAttribute("aria-selected", "false");
+            });
+            btn.classList.add("active");
+            btn.setAttribute("aria-selected", "true");
+            this.currentFilter = btn.dataset.filter;
+            this.render();
+          });
+        });
+
+        const lb = document.getElementById("lightbox");
+        document.getElementById("lightboxClose").addEventListener("click", () => lb.classList.remove("open"));
+        document.getElementById("lightboxPrev").addEventListener("click", () => this.openLightbox(this.lightboxIdx - 1));
+        document.getElementById("lightboxNext").addEventListener("click", () => this.openLightbox(this.lightboxIdx + 1));
+        lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
+        document.addEventListener("keydown", (e) => {
+          if (!lb.classList.contains("open")) return;
+          if (e.key === "Escape") lb.classList.remove("open");
+          if (e.key === "ArrowLeft") this.openLightbox(this.lightboxIdx - 1);
+          if (e.key === "ArrowRight") this.openLightbox(this.lightboxIdx + 1);
+        });
+      },
+
+      openLightbox(idx) {
+        this.lightboxIdx = (idx + CONFIG.photos.length) % CONFIG.photos.length;
+        const p = CONFIG.photos[this.lightboxIdx];
+        const media = document.getElementById("lightboxMedia");
+        media.innerHTML = "";
+        if (p._missing && !p.previewUrl) {
+          media.innerHTML = this.placeholderHTML(p);
+        } else {
+          const img = document.createElement("img");
+          img.src = p.previewUrl || p.src;
+          img.alt = p.title;
+          img.onerror = () => { media.innerHTML = this.placeholderHTML(p); };
+          media.appendChild(img);
+        }
+        document.getElementById("lightboxTitle").textContent = p.title;
+        document.getElementById("lightboxCaption").textContent = p.caption;
+        document.getElementById("lightboxLabel").textContent = `Photo ${p.slot}/5 • ${p.label}`;
+        document.getElementById("lightbox").classList.add("open");
+      }
+    };
+
+    /* =====================================================================
+       CONTENT HYDRATION & LOCALSTORAGE WISHES WALL
+       ===================================================================== */
+    const WISHES_KEY = "silver_jubilee_25_wishes_v1";
+
+    function loadWishes() {
+      try {
+        const raw = localStorage.getItem(WISHES_KEY);
+        return raw ? JSON.parse(raw) : CONFIG.starterWishes.slice();
+      } catch (e) {
+        return CONFIG.starterWishes.slice();
+      }
+    }
+
+    function renderWishes() {
+      const list = document.getElementById("wishesList");
+      const wishes = loadWishes();
+      list.innerHTML = wishes.map(w => `
+        <div class="wish-item">
+          <p>"${Gallery.escape(w.message)}"</p>
+          <div class="wish-meta">— ${Gallery.escape(w.name)}</div>
+        </div>
+      `).join("");
+    }
+
+    function hydrate() {
+      document.getElementById("heroTitle").textContent = CONFIG.coupleDisplayName;
+      document.getElementById("heroDatePill").textContent = CONFIG.dateRangeLabel;
+      document.getElementById("heroSubtitle").textContent = CONFIG.heroSubtitle;
+      document.getElementById("heroDedication").innerHTML = `<span>✦</span><span>With love, from their sons — <strong>${CONFIG.sonsDisplay}</strong></span><span>✦</span>`;
+      document.getElementById("gateDateBadge").textContent = CONFIG.dateRangeLabel;
+      document.getElementById("unlockTitle").textContent = `Happy 25th Anniversary, ${CONFIG.coupleShort}!`;
+      document.getElementById("unlockDedication").textContent = `From ${CONFIG.sonsDisplay}`;
+      document.getElementById("letterSalutation").textContent = CONFIG.letterSalutation;
+      document.getElementById("letterBody").innerHTML = CONFIG.letterParagraphs.map(p => `<p>${Gallery.escape(p)}</p>`).join("");
+      document.getElementById("letterClosing").textContent = CONFIG.letterClosing;
+      document.getElementById("letterSons").textContent = CONFIG.letterSonsSignoff;
+      document.getElementById("footerTitle").textContent = `Happy 25th Anniversary, ${CONFIG.coupleDisplayName}`;
+      document.getElementById("footerSons").textContent = `With love, from their sons — ${CONFIG.sonsDisplay}`;
+
+      document.getElementById("timelineContainer").innerHTML = CONFIG.timeline.map(t => `
+        <div class="timeline-item reveal">
+          <div class="timeline-icon" aria-hidden="true">${t.icon}</div>
+          <div class="timeline-card">
+            <span class="timeline-year">${Gallery.escape(t.year)}</span>
+            <h3>${Gallery.escape(t.title)}</h3>
+            <p>${Gallery.escape(t.description)}</p>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("tributesGrid").innerHTML = CONFIG.tributes.map(t => `
+        <div class="tribute-card">
+          <p class="tribute-quote">"${Gallery.escape(t.quote)}"</p>
+          <div class="tribute-author">
+            <div class="tribute-avatar" aria-hidden="true">${Gallery.escape(t.initials)}</div>
+            <div>
+              <h4>${Gallery.escape(t.author)}</h4>
+              <span>${Gallery.escape(t.role)} • Dedicated to ${CONFIG.coupleShort}</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      renderWishes();
+      document.getElementById("wishForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("wishName").value.trim();
+        const message = document.getElementById("wishMessage").value.trim();
+        if (!name || !message) return;
+        const wishes = loadWishes();
+        wishes.unshift({ name, message });
+        try { localStorage.setItem(WISHES_KEY, JSON.stringify(wishes)); } catch (err) {}
+        document.getElementById("wishName").value = "";
+        document.getElementById("wishMessage").value = "";
+        renderWishes();
+        AudioEngine.playChime(true);
+        Confetti.burst(70, window.innerWidth / 2, window.innerHeight * 0.65);
+      });
+    }
+
+    let revObs = null;
+    function observeReveals() {
+      const els = document.querySelectorAll(".reveal:not(.in-view)");
+      if (!("IntersectionObserver" in window)) { els.forEach(el => el.classList.add("in-view")); return; }
+      if (!revObs) {
+        revObs = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add("in-view"); revObs.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+      }
+      els.forEach(el => revObs.observe(el));
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      hydrate();
+      AmbientStars.init();
+      Confetti.init();
+      Gallery.init();
+      Game.init();
+      updateCounter();
+      setInterval(updateCounter, 1000);
+      observeReveals();
+
+      document.getElementById("barMusicBtn").addEventListener("click", () => AudioEngine.toggle());
+      document.getElementById("confettiBtn").addEventListener("click", () => {
+        AudioEngine.playCelebration();
+        Confetti.burst(115, window.innerWidth / 2, window.innerHeight * 0.3);
+      });
+    });
+  </script>
+</body>
+</html>
